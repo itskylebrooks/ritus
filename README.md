@@ -142,7 +142,7 @@ pnpm run preview
 Run the full local CI gate:
 
 ```bash
-pnpm run ci
+pnpm run check
 ```
 
 ## Project structure
