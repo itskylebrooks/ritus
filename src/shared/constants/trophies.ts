@@ -17,14 +17,7 @@ import {
 import type { ComponentType } from 'react';
 
 export type TrophyGroup =
-  | 'daily_build'
-  | 'daily_break'
-  | 'weekly'
-  | 'monthly'
-  | 'totals'
-  | 'meta'
-  | 'milestone'
-  | 'emoji';
+  'daily_build' | 'daily_break' | 'weekly' | 'monthly' | 'totals' | 'meta' | 'milestone' | 'emoji';
 export interface TrophyDef {
   id: string;
   label: string;

@@ -156,10 +156,7 @@ export default function WeekStrip({
   const appliedCollectibles = useHabitStore((s) => s.progress.appliedCollectibles || {});
   const hasGlow = (appliedCollectibles['animation'] || '').includes('anim_lumina_touch');
   const appliedAccentId = (appliedCollectibles['accent'] as keyof typeof ACCENTS) || 'default';
-  const week = useMemo(
-    () => daysThisWeek(new Date(), weekStart === 'sunday' ? 0 : 1),
-    [weekStart],
-  );
+  const week = useMemo(() => daysThisWeek(new Date(), weekStart === 'sunday' ? 0 : 1), [weekStart]);
 
   return (
     <div className={`flex ${showList ? 'gap-1.5 sm:gap-2.5' : 'gap-1.5'}`}>
