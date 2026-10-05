@@ -130,7 +130,7 @@ pnpm run gen:certs
 pnpm run dev:host
 ```
 
-If cert files are missing, the dev server will fall back to Vite's built-in (untrusted) HTTPS mode and print a warning: `HTTPS certs not found in ./certs — falling back to untrusted self-signed HTTPS. Run \`pnpm run gen:certs\` to create trusted certs.`
+If cert files are missing, the dev server will fall back to plain HTTP and print a warning: `HTTPS certs not found in ./certs — falling back to HTTP. Run \`pnpm run gen:certs\` to create trusted certs.`
 
 Build + preview production:
 

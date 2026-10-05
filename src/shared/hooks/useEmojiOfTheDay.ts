@@ -1,5 +1,5 @@
 /* eslint-disable no-empty */
-import { emojiIndex, EmojiItem, resolveEmojiId } from '@/shared/constants/emojis';
+import { emojiIndex, type EmojiItem, resolveEmojiId } from '@/shared/constants/emojis';
 import { useHabitStore } from '@/shared/store/store';
 import { today } from '@/shared/utils/date';
 import { useCallback, useEffect, useMemo } from 'react';

@@ -15,7 +15,7 @@ installGlobalDiagnostics();
 // Register service worker
 const updateSW = registerSW({
   immediate: true,
-  onRegisteredSW(swUrl, registration) {
+  onRegisteredSW(_swUrl, registration) {
     if (registration) {
       // Check for updates periodically (every 60 seconds in dev, every hour in prod)
       const checkInterval = import.meta.env.DEV ? 60 * 1000 : 60 * 60 * 1000;

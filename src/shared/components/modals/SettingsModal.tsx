@@ -41,8 +41,8 @@ export default function SettingsModal({
   const weekStart = useHabitStore((s) => s.weekStart);
   const setWeekStart = useHabitStore((s) => s.setWeekStart);
 
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  const [reminders, setReminders] = useState(
+  // The reminders value is read by the daily reminder UI, which is disabled for now.
+  const [, setReminders] = useState(
     () => storeReminders || { dailyEnabled: false, dailyTime: '21:00' },
   );
 

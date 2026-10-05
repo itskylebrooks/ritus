@@ -1,3 +1,4 @@
+/// <reference types="vitest" />
 import react from '@vitejs/plugin-react';
 import fs from 'node:fs';
 import { fileURLToPath, URL } from 'node:url';
@@ -18,11 +19,11 @@ export default defineConfig(({ command }) => {
             cert: fs.readFileSync(certPath),
           };
         }
-        // Fallback to built-in (untrusted) TLS if cert files are missing
+        // Vite has no built-in self-signed HTTPS any more, so fall back to plain HTTP
         console.warn(
-          '\x1b[33m[dev] HTTPS certs not found in ./certs — falling back to untrusted self-signed HTTPS. Run `pnpm run gen:certs` to create trusted certs.\x1b[0m',
+          '\x1b[33m[dev] HTTPS certs not found in ./certs — falling back to HTTP. Run `pnpm run gen:certs` to create trusted certs.\x1b[0m',
         );
-        return true;
+        return undefined;
       })(),
     },
     plugins: [

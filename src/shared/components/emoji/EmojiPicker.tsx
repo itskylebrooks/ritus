@@ -1,5 +1,5 @@
 import { useMotionPreferences } from '@/shared/animations';
-import { emojiCategories, emojiIndex, EmojiItem } from '@/shared/constants/emojis';
+import { emojiCategories, emojiIndex, type EmojiItem } from '@/shared/constants/emojis';
 import { useEmojiOfTheDay } from '@/shared/hooks/useEmojiOfTheDay';
 import { useHabitStore } from '@/shared/store/store';
 import { createEmojiRain } from '@/shared/utils/emojiRain';
