@@ -26,7 +26,6 @@ export function usePWA() {
     // Check device type
     const iosDevice = isIOS();
     const androidDevice = isAndroid();
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsIosDevice(iosDevice);
     setIsAndroidDevice(androidDevice);
 

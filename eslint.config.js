@@ -19,6 +19,10 @@ export default defineConfig([
       ecmaVersion: 2022,
       globals: globals.browser,
     },
+    rules: {
+      // Effects here set state on purpose: typing animations, modal transitions, storage checks.
+      'react-hooks/set-state-in-effect': 'off',
+    },
   },
   {
     files: ['**/*.js'],

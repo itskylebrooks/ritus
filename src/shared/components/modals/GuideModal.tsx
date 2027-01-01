@@ -77,7 +77,6 @@ export default function GuideModal({ open, onClose }: GuideModalProps) {
         closeTimer.current = null;
       }
       if (enterRaf.current) cancelAnimationFrame(enterRaf.current);
-      // eslint-disable-next-line react-hooks/set-state-in-effect
       setVisible(true);
       setClosing(false);
       setEntering(true);
