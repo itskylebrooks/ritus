@@ -279,6 +279,8 @@ export default function EmojiPicker() {
                         <button
                           key={item.id}
                           type="button"
+                          // False positive: the close timer ref is only used on click.
+                          // eslint-disable-next-line react-hooks/refs
                           onClick={() => handleSelect(item)}
                           className={`group relative flex h-12 w-12 items-center justify-center rounded-md focus:outline-none ${
                             emojiId === item.id ? 'border border-accent rounded-md' : ''

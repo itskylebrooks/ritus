@@ -96,7 +96,6 @@ export default function AppHeader() {
       const seen = safeGetItem(STORAGE_KEYS.SEEN_GUIDE);
       if (!seen) {
         // show guide on first visit
-        // eslint-disable-next-line react-hooks/set-state-in-effect
         setGuideOpen(true);
       }
     } catch {

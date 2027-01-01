@@ -156,7 +156,6 @@ export default function HabitCard({
   const [_initialDisableEntry] = useState(disableEntryAnim);
 
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     setName(habit.name);
   }, [habit.name]);
 
